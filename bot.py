@@ -4,7 +4,7 @@ from anthropic import Anthropic
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import Application, CommandHandler, MessageHandler, CallbackQueryHandler, ContextTypes, filters
 
-BOT_TOKEN = "9262821612:AAFKMfKgH9y052rHrFFp1x0JrwK9LgSs-vM"
+BOT_TOKEN = "9092309462:AAFgxm8wacJ7mvBUGFK3rAkV6XacO5ob8Gw"
 ANTHROPIC_KEY = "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"
 ADMIN_ID = 8479084318
 SUPPORT_LINK = "https://t.me/deflubinsk"
